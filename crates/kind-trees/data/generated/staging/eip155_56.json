@@ -2,7 +2,7 @@
   {
     "_metadata": {
       "type": "GenericCallResource",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "forwarder": "0x283216664594B1E99727cE36d611E62F1afbf911"
     },
     "logic_ref": "3f3c5332e8a24ab34a30884f6761e1cb4eca8293f991e5a3a141b8e5a3ccf09f",
